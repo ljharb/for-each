@@ -226,3 +226,43 @@ test('string', function (t) {
 
 	t.end();
 });
+
+test('context argument, with a non-empty list', function (t) {
+	var context = {};
+
+	t.test('object', function (st) {
+		st.plan(3);
+
+		var obj = { a: 1 };
+		forEach(obj, function (value, key) {
+			st.equal(this, context, '"this" is the passed context');
+			st.equal(value, 1, 'value is passed as first argument');
+			st.equal(key, 'a', 'key is passed as second argument');
+		}, context);
+	});
+
+	t.test('string', function (st) {
+		st.plan(3);
+
+		forEach('s', function (value, index) {
+			st.equal(this, context, '"this" is the passed context');
+			st.equal(value, 's', 'character is passed as first argument');
+			st.equal(index, 0, 'index is passed as second argument');
+		}, context);
+	});
+
+	t.end();
+});
+
+test('sparse array', function (t) {
+	var arr = [1, 2, 3];
+	delete arr[1];
+
+	/** @type {number[]} */
+	var indexes = [];
+	forEach(arr, function (_item, index) { indexes.push(index); });
+
+	t.deepEqual(indexes, [0, 2], 'holes are skipped');
+
+	t.end();
+});
