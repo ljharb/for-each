@@ -127,7 +127,10 @@ test('object', function (t) {
     };
     var keys = /** @type {const} */ (['a', 'b', 'c']);
 
-    /** @constructor */
+    /**
+     * @constructor
+     * @this {{ a: number, b: number }}
+     */
     function F() {
         this.a = 1;
         this.b = 2;
@@ -148,6 +151,7 @@ test('object', function (t) {
     t.test('iterates only over own keys', function (st) {
         var counter = 0;
 
+        // @ts-expect-error TS 7 does not support constructor functions
         forEach(new F(), function () { counter += 1; });
 
         st.equal(counter, fKeys.length, 'iterated ' + fKeys.length + ' times');
