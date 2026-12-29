@@ -54,7 +54,7 @@ test('second argument: iterator', function (t) {
 	// @ts-expect-error TODO fixme
 	t.doesNotThrow(function () { forEach(arr, setTimeout); }, 'setTimeout is a function');
 
-	/* eslint-env browser */
+	/* global window */
 	if (typeof window !== 'undefined') {
 		t.doesNotThrow(function () { forEach(arr, window.alert); }, 'alert is a function');
 	}
