@@ -38,7 +38,8 @@
 		"lint": "eslint --ext=js,mjs .",
 		"postlint": "tsc && attw -P",
 		"version": "auto-changelog && git add CHANGELOG.md",
-		"postversion": "auto-changelog && git add CHANGELOG.md && git commit --no-edit --amend && git tag -f \"v$(node -e \"console.log(require('./package.json').version)\")\""
+		"postversion": "auto-changelog && git add CHANGELOG.md && git commit --no-edit --amend && git tag -f \"v$(node -e \"console.log(require('./package.json').version)\")\"",
+		"dependencies": "node -p \"process.env.npm_command\" | npx \"dt-clean@^1.2.3\" --auto"
 	},
 	"dependencies": {
 		"is-callable": "^1.2.7"
@@ -47,6 +48,7 @@
 		"@arethetypeswrong/cli": "^0.18.6",
 		"@ljharb/eslint-config": "^22.2.5",
 		"@ljharb/tsconfig": "^0.3.2",
+		"@types/eslint": "^8.56.12",
 		"@types/is-callable": "^1.1.2",
 		"@types/node": "^26.6.12",
 		"auto-changelog": "^2.7.0",
