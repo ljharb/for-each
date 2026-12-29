@@ -1,25 +1,25 @@
 declare function forEach<O extends readonly unknown[], This = undefined>(
-    arr: O,
-    callback: (this: This | void, value: O[number], index: number, array: O) => void,
-    thisArg?: This,
+	arr: O,
+	callback: (this: This | void, value: O[number], index: number, array: O) => void,
+	thisArg?: This,
 ): void;
 
 declare function forEach<O extends ArrayLike<unknown>, This = undefined>(
-    arr: O,
-    callback: (this: This | void, value: O[number], index: number, array: O) => void,
-    thisArg?: This,
+	arr: O,
+	callback: (this: This | void, value: O[number], index: number, array: O) => void,
+	thisArg?: This,
 ): void;
 
 declare function forEach<O extends object, This = undefined>(
-    obj: O,
-    callback: (this: This | void, value: O[keyof O], key: keyof O, obj: O) => void,
-    thisArg?: This,
+	obj: O,
+	callback: (this: This | void, value: O[keyof O], key: keyof O, obj: O) => void,
+	thisArg?: This,
 ): void;
 
 declare function forEach<O extends string, This = undefined>(
-    str: O,
-    callback: (this: This | void, value: O[number], index: number, str: O) => void,
-    thisArg: This,
+	str: O,
+	callback: (this: This | void, value: O[number], index: number, str: O) => void,
+	thisArg: This,
 ): void;
 
 export = forEach;
