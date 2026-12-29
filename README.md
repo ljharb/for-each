@@ -1,6 +1,11 @@
-# for-each [![build status][1]][2]
+# for-each <sup>[![Version Badge][npm-version-svg]][package-url]</sup>
 
-[![browser support][3]][4]
+[![github actions][actions-image]][actions-url]
+[![coverage][codecov-image]][codecov-url]
+[![License][license-image]][license-url]
+[![Downloads][downloads-image]][downloads-url]
+
+[![npm badge][npm-badge-png]][package-url]
 
 A better forEach.
 
@@ -32,8 +37,14 @@ forEach([1, 2, 3], function (value, index, array) {
 
 ## MIT Licenced
 
-  [1]: https://secure.travis-ci.org/Raynos/for-each.png
-  [2]: http://travis-ci.org/Raynos/for-each
-  [3]: https://ci.testling.com/Raynos/for-each.png
-  [4]: https://ci.testling.com/Raynos/for-each
-
+[package-url]: https://npmjs.com/package/for-each
+[npm-version-svg]: https://versionbadg.es/ljharb/for-each.svg
+[npm-badge-png]: https://nodei.co/npm/for-each.png?downloads=true&stars=true
+[license-image]: https://img.shields.io/npm/l/for-each.svg
+[license-url]: LICENSE
+[downloads-image]: https://img.shields.io/npm/dm/for-each.svg
+[downloads-url]: https://npm-stat.com/charts.html?package=for-each
+[codecov-image]: https://codecov.io/gh/ljharb/for-each/branch/main/graphs/badge.svg
+[codecov-url]: https://app.codecov.io/gh/ljharb/for-each/
+[actions-image]: https://img.shields.io/github/check-runs/ljharb/for-each/main
+[actions-url]: https://github.com/ljharb/for-each/actions
