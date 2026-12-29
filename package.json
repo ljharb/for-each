@@ -6,13 +6,13 @@
   "author": "Raynos <raynos2@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Raynos/for-each.git"
+    "url": "git+https://github.com/ljharb/for-each.git"
   },
   "funding": {
     "url": "https://github.com/sponsors/ljharb"
   },
   "main": "index",
-  "homepage": "https://github.com/Raynos/for-each",
+  "homepage": "https://github.com/ljharb/for-each",
   "contributors": [
     {
       "name": "Jake Verbaten"
@@ -23,7 +23,7 @@
     }
   ],
   "bugs": {
-    "url": "https://github.com/Raynos/for-each/issues",
+    "url": "https://github.com/ljharb/for-each/issues",
     "email": "raynos2@gmail.com"
   },
   "license": "MIT",
